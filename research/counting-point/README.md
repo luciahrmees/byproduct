@@ -12,7 +12,7 @@ A second test, which compares countries that switched with those that did not, p
 
 A bale leaves a sorting plant. The recycler then throws out labels, food, moisture and the wrong plastics. The old rules let countries count the bale. [Decision (EU) 2019/665](https://eur-lex.europa.eu/eli/dec_impl/2019/665/oj) counts what enters the recycling step after that. Countries first applied it to different years.
 
-Nobody broke a rule. Both numbers were correct under the rules of their year. The new count is still not output. More can be lost later. For plastic, the German agency says the new point sits very close to the output.
+Nothing here suggests that anyone broke a rule. Each number followed the rules in use at the time. The new count is still not output. More can be lost later. For plastic, the German agency says the new point sits very close to the output.
 
 ## Tonnes that left the count in 2020
 
