@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="18" fill="#191919">
+<title id="t">Plastic packaging recycled in 24 EU countries, percent, 2015 to 2022</title>
+<desc id="d">The published rate falls from 41.4 in 2019 to 37.6 in 2020. On one count it rises from about 36.0 to 37.6.</desc>
+<rect width="600" height="480" fill="#ffffff"/>
+<text x="16" y="30" font-size="21" font-weight="600">Most of the 2020 fall was a new count</text>
+<text x="16" y="56" fill="#666666">Plastic packaging recycled, %, 24 EU countries</text>
+<line x1="52" x2="584" y1="339.0" y2="339.0" stroke="#e4e4e4"/>
+<text x="16" y="345.0" fill="#666666">30</text>
+<line x1="52" x2="584" y1="256.5" y2="256.5" stroke="#e4e4e4"/>
+<text x="16" y="262.5" fill="#666666">35</text>
+<line x1="52" x2="584" y1="174.0" y2="174.0" stroke="#e4e4e4"/>
+<text x="16" y="180.0" fill="#666666">40</text>
+<line x1="52" x2="584" y1="91.5" y2="91.5" stroke="#e4e4e4"/>
+<text x="16" y="97.5" fill="#666666">45</text>
+<text x="62" y="398" text-anchor="middle" fill="#666666">2015</text>
+<text x="130" y="398" text-anchor="middle" fill="#666666">2016</text>
+<text x="198" y="398" text-anchor="middle" fill="#666666">2017</text>
+<text x="266" y="398" text-anchor="middle" fill="#666666">2018</text>
+<text x="334" y="398" text-anchor="middle" fill="#666666">2019</text>
+<text x="402" y="398" text-anchor="middle" fill="#666666">2020</text>
+<text x="470" y="398" text-anchor="middle" fill="#666666">2021</text>
+<text x="538" y="398" text-anchor="middle" fill="#666666">2022</text>
+<polygon points="62,241.7 130,228.8 198,228.2 266,233.2 334,203.3 334,282.9 266,314.7 198,310.5 130,309.3 62,320.0" fill="#257de0" fill-opacity="0.15"/>
+<polyline points="62,157.1 130,141.7 198,140.8 266,146.0 334,150.5" fill="none" stroke="#f47230" stroke-width="3"/>
+<polyline points="62,277.7 130,265.8 198,265.9 266,270.5 334,239.5 402,213.7" fill="none" stroke="#257de0" stroke-width="3" stroke-dasharray="7 5"/>
+<polyline points="402,213.7 470,186.0 538,171.2" fill="none" stroke="#257de0" stroke-width="3"/>
+<circle cx="334" cy="150.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="334" cy="239.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="402" cy="213.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="538" cy="171.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="334" y="136.5" text-anchor="middle" font-weight="600">41.4</text>
+<text x="346" y="269.5" text-anchor="middle" font-weight="600">36.0</text>
+<text x="402" y="239.7" text-anchor="middle" font-weight="600">37.6</text>
+<text x="538" y="157.2" text-anchor="middle" font-weight="600">40.2</text>
+<line x1="16" x2="44" y1="428" y2="428" stroke="#f47230" stroke-width="3"/>
+<text x="52" y="434">Published, old count</text>
+<line x1="300" x2="328" y1="428" y2="428" stroke="#257de0" stroke-width="3"/>
+<text x="336" y="434">Published, new count</text>
+<line x1="16" x2="44" y1="458" y2="458" stroke="#257de0" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="52" y="464">Our estimate on the new count, with range</text>
+</svg>

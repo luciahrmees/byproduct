@@ -1,0 +1,47 @@
+geo,year,material,old_kt,new_kt,source,page
+DE,2019,glass,2594.9,2406.3,UBA Texte 148/2021 table 65,195
+DE,2019,paper,7461.8,6649.2,UBA Texte 148/2021 table 65,195
+DE,2019,metals,920.5,856.7,UBA Texte 148/2021 table 65,195
+DE,2019,aluminium,128.9,106.9,UBA Texte 148/2021 table 65,195
+DE,2019,plastic,1763.6,1407.7,UBA Texte 148/2021 table 65,195
+DE,2019,wood,800.0,775.7,UBA Texte 148/2021 table 65,195
+DE,2020,glass,2639.9,2497.4,UBA Texte 109/2022 table 67,200
+DE,2020,paper,7427.2,6934.4,UBA Texte 109/2022 table 67,200
+DE,2020,metals,916.8,856.7,UBA Texte 109/2022 table 67,200
+DE,2020,aluminium,132.8,99.8,UBA Texte 109/2022 table 67,200
+DE,2020,plastic,1930.1,1524.8,UBA Texte 109/2022 table 67,200
+DE,2020,wood,1030.0,998.5,UBA Texte 109/2022 table 67,200
+DE,2021,glass,2623.1,2479.98,UBA Texte 162/2023 table 77,230
+DE,2021,paper,7739.4,7242.58,UBA Texte 162/2023 table 77,230
+DE,2021,metals,923.3,843.19,UBA Texte 162/2023 table 77,230
+DE,2021,aluminium,135.1,101.65,UBA Texte 162/2023 table 77,230
+DE,2021,plastic,2097.1,1654.7,UBA Texte 162/2023 table 77,230
+DE,2021,wood,1180.0,1143.97,UBA Texte 162/2023 table 77,230
+DE,2022,glass,2530.8,2394.9,UBA Texte 156/2024 table 76,229
+DE,2022,paper,7584.2,7093.1,UBA Texte 156/2024 table 76,229
+DE,2022,metals,898.0,821.7,UBA Texte 156/2024 table 76,229
+DE,2022,aluminium,138.3,106.0,UBA Texte 156/2024 table 76,229
+DE,2022,plastic,2103.2,1691.3,UBA Texte 156/2024 table 76,229
+DE,2022,wood,1050.0,1018.0,UBA Texte 156/2024 table 76,229
+DE,2023,glass,2482.1,2349.3,UBA Texte 66/2026 table 77,235
+DE,2023,paper,7179.0,6709.4,UBA Texte 66/2026 table 77,235
+DE,2023,metals,866.2,796.8,UBA Texte 66/2026 table 77,235
+DE,2023,aluminium,147.2,119.6,UBA Texte 66/2026 table 77,235
+DE,2023,plastic,2041.9,1632.3,UBA Texte 66/2026 table 77,235
+DE,2023,wood,980.0,950.2,UBA Texte 66/2026 table 77,235
+NL,2020,glass,459,394.74,Verpact monitor 2020 for the old count and Eurostat for the new,5
+NL,2020,paper,1296,1296,Verpact monitor 2020 for the old count and Eurostat for the new,5
+NL,2020,plastic,368,272.32,Verpact monitor 2020 for the old count and Eurostat for the new,5
+NL,2020,metals,196,180.32,Verpact monitor 2020 for the old count and Eurostat for the new,5
+NL,2021,glass,447,404,Verpact explanation of the 2021 filing section 3.4,13
+NL,2021,paper,1257,1257,Verpact explanation of the 2021 filing section 3.4,13
+NL,2021,plastic,380,267,Verpact explanation of the 2021 filing section 3.4,13
+NL,2021,metals,190,181,Verpact explanation of the 2021 filing section 3.4,13
+NL,2021,aluminium,36,33,Verpact explanation of the 2021 filing section 3.4,13
+NL,2021,wood,466,465,Verpact explanation of the 2021 filing section 3.4,13
+NL,2022,glass,437,401,Verpact explanation of the 2022 filing section 3.5,19
+NL,2022,paper,1265,1265,Verpact explanation of the 2022 filing section 3.5,19
+NL,2022,plastic,364,252,Verpact explanation of the 2022 filing section 3.5,19
+NL,2022,metals,186,176,Verpact explanation of the 2022 filing section 3.5,19
+NL,2022,aluminium,39,34,Verpact explanation of the 2022 filing section 3.5,19
+NL,2022,wood,365,356,Verpact explanation of the 2022 filing section 3.5,19

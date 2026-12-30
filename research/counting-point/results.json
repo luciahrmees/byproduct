@@ -1,0 +1,2190 @@
+{
+ "two_books": {
+  "plastic": {
+   "EE": {
+    "low": -0.0004028013164290023,
+    "mean": -0.0004028013164290023,
+    "high": -0.0004028013164290023
+   },
+   "ES": {
+    "low": 0.19055215748703058,
+    "mean": 0.21129509922423245,
+    "high": 0.25160118440312285
+   },
+   "IT": {
+    "low": 0.1366248423976435,
+    "mean": 0.14967440587818745,
+    "high": 0.16724777800213686
+   },
+   "HU": {
+    "low": 0.156208769292136,
+    "mean": 0.18782192585717625,
+    "high": 0.24070625350570507
+   },
+   "AT": {
+    "low": 0.14813922299072968,
+    "mean": 0.17375537735750302,
+    "high": 0.19937153172427635
+   },
+   "FI": {
+    "low": 0.3928625686502467,
+    "mean": 0.4070193283649193,
+    "high": 0.42111183676446906
+   },
+   "DE": {
+    "low": 0.19584442753898823,
+    "mean": 0.20383842991530368,
+    "high": 0.21095798960469214
+   },
+   "NL": {
+    "low": 0.26,
+    "mean": 0.2883535762483131,
+    "high": 0.3076923076923077
+   }
+  },
+  "metals": {
+   "ES": {
+    "low": 0.04583695136052168,
+    "mean": 0.05696225781856952,
+    "high": 0.07882473470368379
+   },
+   "IT": {
+    "low": -0.05638490777735816,
+    "mean": -0.009348860989435187,
+    "high": 0.04163192039453578
+   },
+   "HU": {
+    "low": 0.07254056275167298,
+    "mean": 0.10337362825484515,
+    "high": 0.12442004460992917
+   },
+   "FI": {
+    "low": 0.05736323877565919,
+    "mean": 0.06396024119426214,
+    "high": 0.07289473193820695
+   },
+   "DE": {
+    "low": 0.06555410122164052,
+    "mean": 0.07734315619602519,
+    "high": 0.08676486515758697
+   },
+   "NL": {
+    "low": 0.047368421052631615,
+    "mean": 0.06037728730428219,
+    "high": 0.07999999999999996
+   }
+  },
+  "glass": {
+   "ES": {
+    "low": 0.046257428022352665,
+    "mean": 0.06100505228927213,
+    "high": 0.07983478819989065
+   },
+   "IT": {
+    "low": -0.0005416989481989987,
+    "mean": -0.00017968063095147313,
+    "high": 4.488959024329109e-05
+   },
+   "HU": {
+    "low": -0.00021126890043410285,
+    "mean": 0.002192493373598429,
+    "high": 0.0057687228986864625
+   },
+   "FI": {
+    "low": 0.04099689773886417,
+    "mean": 0.051934439395818176,
+    "high": 0.0660708552802507
+   },
+   "DE": {
+    "low": 0.05350308206760401,
+    "mean": 0.05768465194691423,
+    "high": 0.07268102817064237
+   },
+   "NL": {
+    "low": 0.08237986270022879,
+    "mean": 0.10619224356972579,
+    "high": 0.14
+   }
+  },
+  "paper": {
+   "ES": {
+    "low": -0.03098914897165428,
+    "mean": -0.0007294621293922887,
+    "high": 0.011248915913788848
+   },
+   "IT": {
+    "low": -0.0005695883825671544,
+    "mean": -0.0003432660458076997,
+    "high": -8.788180549168523e-05
+   },
+   "HU": {
+    "low": 0.006307099374823766,
+    "mean": 0.010952293514037592,
+    "high": 0.01387910176187035
+   },
+   "FI": {
+    "low": 0.20228587886991056,
+    "mean": 0.22053584981820276,
+    "high": 0.2436205680419099
+   },
+   "DE": {
+    "low": 0.06419360673954055,
+    "mean": 0.07392234090011103,
+    "high": 0.10890133747889252
+   },
+   "NL": {
+    "low": 0.0,
+    "mean": 0.0,
+    "high": 0.0
+   }
+  }
+ },
+ "evidence": {
+  "plastic": {
+   "EE": [
+    -0.0004028013164290023,
+    "two books"
+   ],
+   "ES": [
+    0.21129509922423245,
+    "two books"
+   ],
+   "IT": [
+    0.14967440587818745,
+    "two books"
+   ],
+   "HU": [
+    0.18782192585717625,
+    "two books"
+   ],
+   "AT": [
+    0.17375537735750302,
+    "two books"
+   ],
+   "FI": [
+    0.4070193283649193,
+    "two books"
+   ],
+   "DE": [
+    0.20383842991530368,
+    "two books"
+   ],
+   "NL": [
+    0.2883535762483131,
+    "two books"
+   ],
+   "LU": [
+    0.16649999999999998,
+    "written rate"
+   ],
+   "NO": [
+    0.2335,
+    "written rate"
+   ]
+  },
+  "metals": {
+   "ES": [
+    0.05696225781856952,
+    "two books"
+   ],
+   "IT": [
+    -0.009348860989435187,
+    "two books"
+   ],
+   "HU": [
+    0.10337362825484515,
+    "two books"
+   ],
+   "FI": [
+    0.06396024119426214,
+    "two books"
+   ],
+   "DE": [
+    0.07734315619602519,
+    "two books"
+   ],
+   "NL": [
+    0.06037728730428219,
+    "two books"
+   ],
+   "LU": [
+    0.27,
+    "written rate"
+   ]
+  },
+  "glass": {
+   "ES": [
+    0.06100505228927213,
+    "two books"
+   ],
+   "IT": [
+    -0.00017968063095147313,
+    "two books"
+   ],
+   "HU": [
+    0.002192493373598429,
+    "two books"
+   ],
+   "FI": [
+    0.051934439395818176,
+    "two books"
+   ],
+   "DE": [
+    0.05768465194691423,
+    "two books"
+   ],
+   "NL": [
+    0.10619224356972579,
+    "two books"
+   ],
+   "LU": [
+    0.09,
+    "written rate"
+   ],
+   "NO": [
+    0.0,
+    "written rate"
+   ]
+  },
+  "paper": {
+   "ES": [
+    -0.0007294621293922887,
+    "two books"
+   ],
+   "IT": [
+    -0.0003432660458076997,
+    "two books"
+   ],
+   "HU": [
+    0.010952293514037592,
+    "two books"
+   ],
+   "FI": [
+    0.22053584981820276,
+    "two books"
+   ],
+   "DE": [
+    0.07392234090011103,
+    "two books"
+   ],
+   "NL": [
+    0.0,
+    "two books"
+   ],
+   "LU": [
+    0.02,
+    "written rate"
+   ],
+   "NO": [
+    0.08,
+    "written rate"
+   ]
+  }
+ },
+ "experiment": {
+  "plastic": {
+   "2020": {
+    "percent": -12.862266021224645,
+    "p_fall": 0.022497420020639834,
+    "p_two_sided": 0.07863777089783282,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 rate": {
+    "percent": -19.015896465566364,
+    "p_fall": 0.000825593395252838,
+    "p_two_sided": 0.015273477812177503,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 median": {
+    "percent": -10.995552120866448,
+    "p_fall": 0.02456140350877193,
+    "p_two_sided": 0.09659442724458205,
+    "treated": 16,
+    "controls": 4
+   },
+   "2019 to 2021": {
+    "percent": -13.30394894853615,
+    "p_fall": 0.07105,
+    "p_two_sided": 0.2058,
+    "treated": 16,
+    "controls": 6
+   },
+   "sorting output 2020": {
+    "percent": -22.908741379963004,
+    "p_fall": 0.04285714285714286,
+    "p_two_sided": 0.08571428571428572,
+    "treated": 4,
+    "controls": 4
+   },
+   "with Sweden": {
+    "percent": -14.491428566297026,
+    "p_fall": 0.01821219715956558,
+    "p_two_sided": 0.06516290726817042,
+    "treated": 17,
+    "controls": 4
+   },
+   "Romania as control": {
+    "percent": -12.597414012326125,
+    "p_fall": 0.01805985552115583,
+    "p_two_sided": 0.06121001031991744,
+    "treated": 15,
+    "controls": 5
+   },
+   "2019 to 2021 with Greece": {
+    "percent": -15.094917043073375,
+    "p_fall": 0.036,
+    "p_two_sided": 0.11675,
+    "treated": 16,
+    "controls": 7
+   },
+   "energy recovery": {
+    "percent": -4.838088981919364,
+    "p_fall": 0.36197110423116613,
+    "p_two_sided": 0.717750257997936,
+    "treated": 15,
+    "controls": 4
+   },
+   "home": {
+    "percent": -28.357442736635253,
+    "p_fall": 0.0967032967032967,
+    "p_two_sided": 0.1824175824175824,
+    "treated": 12,
+    "controls": 4
+   },
+   "exported within the EU": {
+    "percent": 14.910067463547861,
+    "p_fall": 0.6600732600732601,
+    "p_two_sided": 0.6161172161172161,
+    "treated": 11,
+    "controls": 4
+   },
+   "placebo 2016": {
+    "percent": -0.7418001158511434,
+    "p_fall": 0.42535,
+    "p_two_sided": 0.91545,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2017": {
+    "percent": 1.6465080294693069,
+    "p_fall": 0.6868,
+    "p_two_sided": 0.66575,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2018": {
+    "percent": 0.35140334068273216,
+    "p_fall": 0.53405,
+    "p_two_sided": 0.93955,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2019": {
+    "percent": -1.442004783118045,
+    "p_fall": 0.3528,
+    "p_two_sided": 0.73205,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2021": {
+    "percent": -0.48148591850969424,
+    "p_fall": 0.5535603715170279,
+    "p_two_sided": 0.9393188854489164,
+    "treated": 16,
+    "controls": 4
+   },
+   "leave one out": [
+    -14.893232436699687,
+    -10.672701235428372
+   ]
+  },
+  "metals": {
+   "2020": {
+    "percent": -2.362119525218598,
+    "p_fall": 0.40598555211558307,
+    "p_two_sided": 0.76656346749226,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 rate": {
+    "percent": -4.900266058157277,
+    "p_fall": 0.22786377708978328,
+    "p_two_sided": 0.44788441692466463,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 median": {
+    "percent": 2.2486287872973687,
+    "p_fall": 0.638390092879257,
+    "p_two_sided": 0.7314757481940144,
+    "treated": 16,
+    "controls": 4
+   },
+   "2019 to 2021": {
+    "percent": -0.27644361645638993,
+    "p_fall": 0.4649,
+    "p_two_sided": 0.97195,
+    "treated": 16,
+    "controls": 6
+   },
+   "sorting output 2020": {
+    "percent": 43.33904120870766,
+    "p_fall": 1.0,
+    "p_two_sided": 0.02857142857142857,
+    "treated": 4,
+    "controls": 4
+   },
+   "with Sweden": {
+    "percent": -1.8923091987169238,
+    "p_fall": 0.43124477861319965,
+    "p_two_sided": 0.8098579782790309,
+    "treated": 17,
+    "controls": 4
+   },
+   "Romania as control": {
+    "percent": -3.7749173562715455,
+    "p_fall": 0.3106295149638803,
+    "p_two_sided": 0.5964912280701754,
+    "treated": 15,
+    "controls": 5
+   },
+   "2019 to 2021 with Greece": {
+    "percent": -1.3041545839312163,
+    "p_fall": 0.41095,
+    "p_two_sided": 0.8597,
+    "treated": 16,
+    "controls": 7
+   },
+   "energy recovery": {
+    "percent": -64.20993074975956,
+    "p_fall": 0.13333333333333333,
+    "p_two_sided": 0.4666666666666667,
+    "treated": 4,
+    "controls": 2
+   },
+   "home": {
+    "percent": -25.64496374195685,
+    "p_fall": 0.11813186813186813,
+    "p_two_sided": 0.20604395604395603,
+    "treated": 11,
+    "controls": 3
+   },
+   "exported within the EU": {
+    "percent": -23.255148096372036,
+    "p_fall": 0.06893106893106893,
+    "p_two_sided": 0.13086913086913088,
+    "treated": 10,
+    "controls": 4
+   },
+   "placebo 2016": {
+    "percent": 5.4817869446759815,
+    "p_fall": 0.8181,
+    "p_two_sided": 0.36245,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2017": {
+    "percent": -8.562323074020906,
+    "p_fall": 0.03695,
+    "p_two_sided": 0.04485,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2018": {
+    "percent": 4.8129343416174475,
+    "p_fall": 0.76795,
+    "p_two_sided": 0.46675,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2019": {
+    "percent": -1.267680391981807,
+    "p_fall": 0.42165,
+    "p_two_sided": 0.82585,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2021": {
+    "percent": 4.871948885079003,
+    "p_fall": 0.7318885448916409,
+    "p_two_sided": 0.4893704850361197,
+    "treated": 16,
+    "controls": 4
+   },
+   "leave one out": [
+    -3.781106144267332,
+    0.05349298496291066
+   ]
+  },
+  "glass": {
+   "2020": {
+    "percent": -1.805514888437576,
+    "p_fall": 0.4262125902992776,
+    "p_two_sided": 0.822703818369453,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 rate": {
+    "percent": 6.360640766347636,
+    "p_fall": 0.8189886480908153,
+    "p_two_sided": 0.3585139318885449,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 median": {
+    "percent": -5.4070588174779495,
+    "p_fall": 0.15933952528379772,
+    "p_two_sided": 0.4090815273477812,
+    "treated": 16,
+    "controls": 4
+   },
+   "2019 to 2021": {
+    "percent": 1.5863024876465959,
+    "p_fall": 0.5754,
+    "p_two_sided": 0.84445,
+    "treated": 16,
+    "controls": 6
+   },
+   "sorting output 2020": {
+    "percent": 1.0838668355107384,
+    "p_fall": 0.5285714285714286,
+    "p_two_sided": 0.9714285714285714,
+    "treated": 4,
+    "controls": 4
+   },
+   "with Sweden": {
+    "percent": -1.7847485701898869,
+    "p_fall": 0.427234753550543,
+    "p_two_sided": 0.8210526315789474,
+    "treated": 17,
+    "controls": 4
+   },
+   "Romania as control": {
+    "percent": -4.076479394789557,
+    "p_fall": 0.29211816305469557,
+    "p_two_sided": 0.5684339525283798,
+    "treated": 15,
+    "controls": 5
+   },
+   "2019 to 2021 with Greece": {
+    "percent": 0.1945458511174447,
+    "p_fall": 0.50915,
+    "p_two_sided": 0.9797,
+    "treated": 16,
+    "controls": 7
+   },
+   "energy recovery": null,
+   "home": {
+    "percent": -21.355233175166568,
+    "p_fall": 0.1401098901098901,
+    "p_two_sided": 0.36538461538461536,
+    "treated": 12,
+    "controls": 4
+   },
+   "exported within the EU": {
+    "percent": 60.8300626271576,
+    "p_fall": 0.9340659340659341,
+    "p_two_sided": 0.09743589743589744,
+    "treated": 11,
+    "controls": 4
+   },
+   "placebo 2016": {
+    "percent": -1.633353872950627,
+    "p_fall": 0.3576,
+    "p_two_sided": 0.77035,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2017": {
+    "percent": -1.757368073759169,
+    "p_fall": 0.49045,
+    "p_two_sided": 0.76555,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2018": {
+    "percent": 3.5685083587642774,
+    "p_fall": 0.7877,
+    "p_two_sided": 0.41375,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2019": {
+    "percent": -11.443263205425492,
+    "p_fall": 0.01615,
+    "p_two_sided": 0.01615,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2021": {
+    "percent": 0.32390929981291894,
+    "p_fall": 0.5739938080495356,
+    "p_two_sided": 0.9661506707946337,
+    "treated": 16,
+    "controls": 4
+   },
+   "leave one out": [
+    -9.216667195799443,
+    2.0277454341361967
+   ]
+  },
+  "paper": {
+   "2020": {
+    "percent": -4.210396916240433,
+    "p_fall": 0.1696594427244582,
+    "p_two_sided": 0.3380804953560371,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 rate": {
+    "percent": -6.5692990549557795,
+    "p_fall": 0.13601651186790506,
+    "p_two_sided": 0.295562435500516,
+    "treated": 16,
+    "controls": 4
+   },
+   "2020 median": {
+    "percent": -2.238006061017317,
+    "p_fall": 0.31475748194014447,
+    "p_two_sided": 0.6569659442724458,
+    "treated": 16,
+    "controls": 4
+   },
+   "2019 to 2021": {
+    "percent": -2.181066633425721,
+    "p_fall": 0.2894,
+    "p_two_sided": 0.5733,
+    "treated": 16,
+    "controls": 6
+   },
+   "sorting output 2020": {
+    "percent": -11.79443084950188,
+    "p_fall": 0.05714285714285714,
+    "p_two_sided": 0.11428571428571428,
+    "treated": 4,
+    "controls": 4
+   },
+   "with Sweden": {
+    "percent": -3.9186288969277117,
+    "p_fall": 0.1799498746867168,
+    "p_two_sided": 0.35889724310776944,
+    "treated": 17,
+    "controls": 4
+   },
+   "Romania as control": {
+    "percent": -2.5404623023529194,
+    "p_fall": 0.2627708978328173,
+    "p_two_sided": 0.5395381836945304,
+    "treated": 15,
+    "controls": 5
+   },
+   "2019 to 2021 with Greece": {
+    "percent": -1.7816861150027785,
+    "p_fall": 0.30755,
+    "p_two_sided": 0.6154,
+    "treated": 16,
+    "controls": 7
+   },
+   "energy recovery": {
+    "percent": 60.34949299439014,
+    "p_fall": 0.7569659442724458,
+    "p_two_sided": 0.4486584107327141,
+    "treated": 15,
+    "controls": 4
+   },
+   "home": {
+    "percent": 3.5567880351601966,
+    "p_fall": 0.5304029304029304,
+    "p_two_sided": 0.7919413919413919,
+    "treated": 11,
+    "controls": 4
+   },
+   "exported within the EU": {
+    "percent": 8.672300685939627,
+    "p_fall": 0.6973026973026973,
+    "p_two_sided": 0.8581418581418582,
+    "treated": 10,
+    "controls": 4
+   },
+   "placebo 2016": {
+    "percent": -2.480126073833133,
+    "p_fall": 0.10135,
+    "p_two_sided": 0.1955,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2017": {
+    "percent": 1.9395948195096713,
+    "p_fall": 0.78465,
+    "p_two_sided": 0.4241,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2018": {
+    "percent": 2.672505530668512,
+    "p_fall": 0.7864,
+    "p_two_sided": 0.4307,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2019": {
+    "percent": -3.8186906940593457,
+    "p_fall": 0.1538,
+    "p_two_sided": 0.31735,
+    "treated": 16,
+    "controls": 6
+   },
+   "placebo 2021": {
+    "percent": -0.14095667808112777,
+    "p_fall": 0.5098039215686274,
+    "p_two_sided": 0.9777089783281734,
+    "treated": 16,
+    "controls": 4
+   },
+   "leave one out": [
+    -7.860868216183281,
+    1.1527069862639072
+   ]
+  }
+ },
+ "dose": {
+  "written rates": {
+   "slope": 0.5329943237446333,
+   "p": 0.0139,
+   "points": 13,
+   "r": 0.6130971398274319
+  },
+  "all evidence": {
+   "slope": 0.5072779591425002,
+   "p": 0.0018,
+   "points": 28,
+   "r": 0.5423196025294096
+  },
+  "all evidence, plastic": {
+   "slope": 0.610828257700025,
+   "p": 0.04405,
+   "points": 8,
+   "r": 0.6810703625343227
+  },
+  "all evidence, within material": {
+   "slope": 0.43774299241902836,
+   "p": 0.02535,
+   "points": 28,
+   "r": 0.38427154222402954
+  },
+  "written rates, placebo 2016": {
+   "slope": -0.12913605806482717,
+   "p": 0.888,
+   "points": 13,
+   "r": -0.36444425798775243
+  },
+  "written rates, placebo 2017": {
+   "slope": 0.12520347693693795,
+   "p": 0.1733,
+   "points": 13,
+   "r": 0.28764105349081265
+  },
+  "written rates, placebo 2018": {
+   "slope": 0.15767791429385264,
+   "p": 0.20345,
+   "points": 13,
+   "r": 0.25508321687730545
+  },
+  "written rates, placebo 2021": {
+   "slope": -0.19710693401119417,
+   "p": 0.71735,
+   "points": 13,
+   "r": -0.2074532147477852
+  }
+ },
+ "corrected": {
+  "plastic 2015": {
+   "reported": 5528930.0,
+   "low": 4175869.8359957263,
+   "central": 4561533.551179171,
+   "high": 4890846.728454232,
+   "generated": 13663999.0,
+   "missing": []
+  },
+  "plastic 2016": {
+   "reported": 5947735.0,
+   "low": 4453502.0589214545,
+   "central": 4896608.801293824,
+   "high": 5275217.220181945,
+   "generated": 14037118.0,
+   "missing": []
+  },
+  "plastic 2017": {
+   "reported": 6063442.0,
+   "low": 4553625.078247013,
+   "central": 4991395.643949685,
+   "high": 5364242.813104883,
+   "generated": 14551776.0,
+   "missing": []
+  },
+  "plastic 2018": {
+   "reported": 6138943.0,
+   "low": 4610458.6900622435,
+   "central": 5051000.525794121,
+   "high": 5425196.491857245,
+   "generated": 14817436.0,
+   "missing": []
+  },
+  "plastic 2019": {
+   "reported": 6271601.0,
+   "low": 4994686.327138259,
+   "central": 5448857.358906956,
+   "high": 5831852.614543959,
+   "generated": 15262789.0,
+   "missing": []
+  },
+  "plastic 2020": {
+   "reported": 5226553.0,
+   "low": 5226553.0,
+   "central": 5226553.0,
+   "high": 5226553.0,
+   "generated": 13902076.0,
+   "missing": [
+    "BG",
+    "EL",
+    "PL"
+   ]
+  },
+  "plastic 2021": {
+   "reported": 6444798.0,
+   "low": 6210770.992283861,
+   "central": 6335968.120262213,
+   "high": 6445021.851192387,
+   "generated": 16228717.0,
+   "missing": []
+  },
+  "plastic 2022": {
+   "reported": 6565636.0,
+   "low": 6565636.0,
+   "central": 6565636.0,
+   "high": 6565636.0,
+   "generated": 16214292.0,
+   "missing": []
+  },
+  "plastic 2023": {
+   "reported": 6293574.0,
+   "low": 6293574.0,
+   "central": 6293574.0,
+   "high": 6293574.0,
+   "generated": 15010932.0,
+   "missing": [
+    "BG",
+    "CZ",
+    "HU"
+   ]
+  },
+  "metals 2015": {
+   "reported": 3034505.0,
+   "low": 2639132.79856494,
+   "central": 2871856.4385258234,
+   "high": 3020952.98236869,
+   "generated": 3827877.0,
+   "missing": []
+  },
+  "metals 2016": {
+   "reported": 3054111.0,
+   "low": 2658009.61680401,
+   "central": 2891247.8271604497,
+   "high": 3040824.2053190838,
+   "generated": 3810258.0,
+   "missing": []
+  },
+  "metals 2017": {
+   "reported": 3211249.0,
+   "low": 2789188.174954721,
+   "central": 3039962.5847368115,
+   "high": 3199927.8257181197,
+   "generated": 3984306.0,
+   "missing": []
+  },
+  "metals 2018": {
+   "reported": 3232304.0,
+   "low": 2812643.7733767782,
+   "central": 3061844.2485733563,
+   "high": 3221748.6579687013,
+   "generated": 3899817.0,
+   "missing": []
+  },
+  "metals 2019": {
+   "reported": 3225707.0,
+   "low": 2876949.2229262455,
+   "central": 3124475.0414575078,
+   "high": 3277801.804309398,
+   "generated": 3973834.0,
+   "missing": []
+  },
+  "metals 2020": {
+   "reported": 2664254.0,
+   "low": 2664254.0,
+   "central": 2664254.0,
+   "high": 2664254.0,
+   "generated": 3578890.0,
+   "missing": [
+    "BG",
+    "EL",
+    "PL"
+   ]
+  },
+  "metals 2021": {
+   "reported": 3132150.0,
+   "low": 3059866.95,
+   "central": 3115026.8840286783,
+   "high": 3147245.0855856156,
+   "generated": 4175287.0,
+   "missing": []
+  },
+  "metals 2022": {
+   "reported": 3139755.0,
+   "low": 3139755.0,
+   "central": 3139755.0,
+   "high": 3139755.0,
+   "generated": 4093904.0,
+   "missing": []
+  },
+  "metals 2023": {
+   "reported": 2914711.0,
+   "low": 2914711.0,
+   "central": 2914711.0,
+   "high": 2914711.0,
+   "generated": 3725824.0,
+   "missing": [
+    "BG",
+    "CZ",
+    "HU"
+   ]
+  },
+  "glass 2015": {
+   "reported": 10002899.0,
+   "low": 9148852.90319648,
+   "central": 9547496.027144317,
+   "high": 9797516.424805075,
+   "generated": 13475823.0,
+   "missing": []
+  },
+  "glass 2016": {
+   "reported": 10442090.0,
+   "low": 9545226.921670536,
+   "central": 9964633.57330367,
+   "high": 10227689.637681566,
+   "generated": 13858185.0,
+   "missing": []
+  },
+  "glass 2017": {
+   "reported": 10667776.0,
+   "low": 9751874.588162502,
+   "central": 10180578.005365875,
+   "high": 10449548.421682319,
+   "generated": 14069439.0,
+   "missing": []
+  },
+  "glass 2018": {
+   "reported": 10993982.0,
+   "low": 10058171.179252932,
+   "central": 10497982.056422401,
+   "high": 10774530.414620208,
+   "generated": 14512547.0,
+   "missing": []
+  },
+  "glass 2019": {
+   "reported": 11498773.0,
+   "low": 10707319.78268598,
+   "central": 11127324.431458991,
+   "high": 11404613.948995493,
+   "generated": 15202260.0,
+   "missing": []
+  },
+  "glass 2020": {
+   "reported": 10417352.0,
+   "low": 10417352.0,
+   "central": 10417352.0,
+   "high": 10417352.0,
+   "generated": 13656309.0,
+   "missing": [
+    "BG",
+    "EL",
+    "PL"
+   ]
+  },
+  "glass 2021": {
+   "reported": 11663338.0,
+   "low": 11518585.42,
+   "central": 11606667.834681727,
+   "high": 11663898.088002393,
+   "generated": 15691777.0,
+   "missing": []
+  },
+  "glass 2022": {
+   "reported": 11788209.0,
+   "low": 11788209.0,
+   "central": 11788209.0,
+   "high": 11788209.0,
+   "generated": 15530629.0,
+   "missing": []
+  },
+  "glass 2023": {
+   "reported": 10910303.0,
+   "low": 10910303.0,
+   "central": 10910303.0,
+   "high": 10910303.0,
+   "generated": 14461926.0,
+   "missing": [
+    "BG",
+    "CZ",
+    "HU"
+   ]
+  },
+  "paper 2015": {
+   "reported": 25277263.0,
+   "low": 22370471.94591785,
+   "central": 24558116.94222543,
+   "high": 25104028.087614838,
+   "generated": 30132334.0,
+   "missing": []
+  },
+  "paper 2016": {
+   "reported": 26205755.0,
+   "low": 23184041.4658183,
+   "central": 25473936.810070988,
+   "high": 26043603.13054349,
+   "generated": 30675259.0,
+   "missing": []
+  },
+  "paper 2017": {
+   "reported": 26863624.0,
+   "low": 23735360.883239888,
+   "central": 26114140.03412397,
+   "high": 26700960.739345636,
+   "generated": 31439703.0,
+   "missing": []
+  },
+  "paper 2018": {
+   "reported": 26754891.0,
+   "low": 23654977.23588305,
+   "central": 26012543.682241023,
+   "high": 26593473.508374117,
+   "generated": 31768705.0,
+   "missing": []
+  },
+  "paper 2019": {
+   "reported": 26506699.0,
+   "low": 24214086.632574026,
+   "central": 26300164.931961074,
+   "high": 26809789.814188212,
+   "generated": 32268794.0,
+   "missing": []
+  },
+  "paper 2020": {
+   "reported": 24372893.0,
+   "low": 24372893.0,
+   "central": 24372893.0,
+   "high": 24372893.0,
+   "generated": 29952760.0,
+   "missing": [
+    "BG",
+    "EL",
+    "PL"
+   ]
+  },
+  "paper 2021": {
+   "reported": 28172445.0,
+   "low": 27715294.17113674,
+   "central": 28143404.211800363,
+   "high": 28230595.735186372,
+   "generated": 34030992.0,
+   "missing": []
+  },
+  "paper 2022": {
+   "reported": 28275954.0,
+   "low": 28275954.0,
+   "central": 28275954.0,
+   "high": 28275954.0,
+   "generated": 34000341.0,
+   "missing": []
+  },
+  "paper 2023": {
+   "reported": 26960180.0,
+   "low": 26960180.0,
+   "central": 26960180.0,
+   "high": 26960180.0,
+   "generated": 30970810.0,
+   "missing": [
+    "BG",
+    "CZ",
+    "HU"
+   ]
+  }
+ },
+ "corrected_24": {
+  "plastic 2015": {
+   "reported": 5105399.0,
+   "low": 3876690.6347212535,
+   "central": 4195830.027727911,
+   "high": 4467196.783642299,
+   "generated": 12444912.0,
+   "missing": []
+  },
+  "plastic 2016": {
+   "reported": 5343492.0,
+   "low": 4049735.2443788946,
+   "central": 4385593.499099059,
+   "high": 4670782.46097604,
+   "generated": 12734902.0,
+   "missing": []
+  },
+  "plastic 2017": {
+   "reported": 5546611.0,
+   "low": 4188899.6736863386,
+   "central": 4545298.5042021945,
+   "high": 4847266.321269388,
+   "generated": 13202490.0,
+   "missing": []
+  },
+  "plastic 2018": {
+   "reported": 5628983.0,
+   "low": 4248655.098696392,
+   "central": 4609937.890638414,
+   "high": 4915094.777492496,
+   "generated": 13499061.0,
+   "missing": []
+  },
+  "plastic 2019": {
+   "reported": 5692338.0,
+   "low": 4589430.528095868,
+   "central": 4950513.150881152,
+   "high": 5252423.173414798,
+   "generated": 13740842.0,
+   "missing": []
+  },
+  "plastic 2020": {
+   "reported": 5226553.0,
+   "low": 5226553.0,
+   "central": 5226553.0,
+   "high": 5226553.0,
+   "generated": 13902076.0,
+   "missing": []
+  },
+  "plastic 2021": {
+   "reported": 5713708.0,
+   "low": 5713708.0,
+   "central": 5713708.0,
+   "high": 5713708.0,
+   "generated": 14549481.0,
+   "missing": []
+  },
+  "plastic 2022": {
+   "reported": 5853093.0,
+   "low": 5853093.0,
+   "central": 5853093.0,
+   "high": 5853093.0,
+   "generated": 14571600.0,
+   "missing": []
+  },
+  "metals 2015": {
+   "reported": 2790999.0,
+   "low": 2443063.90856494,
+   "central": 2639587.805181967,
+   "high": 2767540.5487665627,
+   "generated": 3431449.0,
+   "missing": []
+  },
+  "metals 2016": {
+   "reported": 2824677.0,
+   "low": 2471326.87680401,
+   "central": 2671941.163830667,
+   "high": 2802462.3317914326,
+   "generated": 3427242.0,
+   "missing": []
+  },
+  "metals 2017": {
+   "reported": 2898703.0,
+   "low": 2537915.7049547206,
+   "central": 2741931.657913196,
+   "high": 2874585.8911320344,
+   "generated": 3501648.0,
+   "missing": []
+  },
+  "metals 2018": {
+   "reported": 2953627.0,
+   "low": 2583993.7233767784,
+   "central": 2795018.121863035,
+   "high": 2932624.380331174,
+   "generated": 3528914.0,
+   "missing": []
+  },
+  "metals 2019": {
+   "reported": 2901368.0,
+   "low": 2615784.5529262456,
+   "central": 2815101.3947318997,
+   "high": 2940269.9199725594,
+   "generated": 3586025.0,
+   "missing": []
+  },
+  "metals 2020": {
+   "reported": 2664254.0,
+   "low": 2664254.0,
+   "central": 2664254.0,
+   "high": 2664254.0,
+   "generated": 3578890.0,
+   "missing": []
+  },
+  "metals 2021": {
+   "reported": 2768550.0,
+   "low": 2768550.0,
+   "central": 2768550.0,
+   "high": 2768550.0,
+   "generated": 3748845.0,
+   "missing": []
+  },
+  "metals 2022": {
+   "reported": 2760397.0,
+   "low": 2760397.0,
+   "central": 2760397.0,
+   "high": 2760397.0,
+   "generated": 3670569.0,
+   "missing": []
+  },
+  "glass 2015": {
+   "reported": 9293001.0,
+   "low": 8527464.58319648,
+   "central": 8872249.279632302,
+   "high": 9087275.956229638,
+   "generated": 12199309.0,
+   "missing": []
+  },
+  "glass 2016": {
+   "reported": 9652507.0,
+   "low": 8853946.601670533,
+   "central": 9213535.753511367,
+   "high": 9437726.277264701,
+   "generated": 12512029.0,
+   "missing": []
+  },
+  "glass 2017": {
+   "reported": 9831198.0,
+   "low": 9020099.188162504,
+   "central": 9385029.883160004,
+   "high": 9612564.911266686,
+   "generated": 12702505.0,
+   "missing": []
+  },
+  "glass 2018": {
+   "reported": 10151763.0,
+   "low": 9319168.57925293,
+   "central": 9696171.942064073,
+   "high": 9931912.04165366,
+   "generated": 13125184.0,
+   "missing": []
+  },
+  "glass 2019": {
+   "reported": 10471767.0,
+   "low": 9808756.78268598,
+   "central": 10150603.449135186,
+   "high": 10377110.967295468,
+   "generated": 13639095.0,
+   "missing": []
+  },
+  "glass 2020": {
+   "reported": 10417352.0,
+   "low": 10417352.0,
+   "central": 10417352.0,
+   "high": 10417352.0,
+   "generated": 13656309.0,
+   "missing": []
+  },
+  "glass 2021": {
+   "reported": 10537296.0,
+   "low": 10537296.0,
+   "central": 10537296.0,
+   "high": 10537296.0,
+   "generated": 14042232.0,
+   "missing": []
+  },
+  "glass 2022": {
+   "reported": 10746752.0,
+   "low": 10746752.0,
+   "central": 10746752.0,
+   "high": 10746752.0,
+   "generated": 13937167.0,
+   "missing": []
+  },
+  "paper 2015": {
+   "reported": 23640909.0,
+   "low": 21035563.80474905,
+   "central": 22940912.476224396,
+   "high": 23429329.41622157,
+   "generated": 28075624.0,
+   "missing": []
+  },
+  "paper 2016": {
+   "reported": 24345204.0,
+   "low": 21667591.84990796,
+   "central": 23635245.062605646,
+   "high": 24139281.56905677,
+   "generated": 28279278.0,
+   "missing": []
+  },
+  "paper 2017": {
+   "reported": 24861118.0,
+   "low": 22104305.599539068,
+   "central": 24135230.669845864,
+   "high": 24651205.274017066,
+   "generated": 29074995.0,
+   "missing": []
+  },
+  "paper 2018": {
+   "reported": 24757190.0,
+   "low": 22038422.80716973,
+   "central": 24039055.253127694,
+   "high": 24547289.705905624,
+   "generated": 29468871.0,
+   "missing": []
+  },
+  "paper 2019": {
+   "reported": 24366980.0,
+   "low": 22484953.556923456,
+   "central": 24186528.655898016,
+   "high": 24617843.251968835,
+   "generated": 29708055.0,
+   "missing": []
+  },
+  "paper 2020": {
+   "reported": 24372893.0,
+   "low": 24372893.0,
+   "central": 24372893.0,
+   "high": 24372893.0,
+   "generated": 29952760.0,
+   "missing": []
+  },
+  "paper 2021": {
+   "reported": 25834579.0,
+   "low": 25834579.0,
+   "central": 25834579.0,
+   "high": 25834579.0,
+   "generated": 31112685.0,
+   "missing": []
+  },
+  "paper 2022": {
+   "reported": 25701595.0,
+   "low": 25701595.0,
+   "central": 25701595.0,
+   "high": 25701595.0,
+   "generated": 31106612.0,
+   "missing": []
+  }
+ },
+ "pool": {
+  "plastic": [
+   -0.0004028013164290023,
+   0.19583017788623996,
+   0.42111183676446906
+  ],
+  "metals": [
+   -0.05638490777735816,
+   0.06396024119426214,
+   0.27
+  ],
+  "glass": [
+   -0.0005416989481989987,
+   0.0548095456713662,
+   0.14
+  ],
+  "paper": [
+   -0.03098914897165428,
+   0.015476146757018796,
+   0.2436205680419099
+  ]
+ },
+ "vanished_2020": {
+  "plastic": {
+   "filed_twice": 921725.494,
+   "low": 923026.7443234014,
+   "central": 1184492.1571392147,
+   "high": 1703297.102447516
+  },
+  "metals": {
+   "filed_twice": 118484.71999999997,
+   "low": 87267.6283724174,
+   "central": 165284.25984119042,
+   "high": 365189.6378082192
+  },
+  "glass": {
+   "filed_twice": 289634.677,
+   "low": 291318.0959300931,
+   "central": 505932.4048005652,
+   "high": 890433.576054434
+  },
+  "paper": {
+   "filed_twice": 611273.2939999996,
+   "low": 417441.2224722644,
+   "central": 721313.8268272765,
+   "high": 2849778.2333192783
+  }
+ },
+ "vanished_2020_by_country": [
+  [
+   "DE",
+   2020,
+   "glass",
+   142500,
+   142500,
+   142500,
+   "two books"
+  ],
+  [
+   "FR",
+   2020,
+   "glass",
+   -1221,
+   130735,
+   367016,
+   "median of other countries"
+  ],
+  [
+   "ES",
+   2020,
+   "glass",
+   78517,
+   78517,
+   78517,
+   "two books"
+  ],
+  [
+   "NL",
+   2020,
+   "glass",
+   64260,
+   64260,
+   64260,
+   "two books"
+  ],
+  [
+   "BE",
+   2020,
+   "glass",
+   -217,
+   23268,
+   65321,
+   "median of other countries"
+  ],
+  [
+   "AT",
+   2020,
+   "glass",
+   -138,
+   14743,
+   41390,
+   "median of other countries"
+  ],
+  [
+   "SE",
+   2020,
+   "glass",
+   0,
+   12638,
+   35479,
+   "median of other countries"
+  ],
+  [
+   "RO",
+   2020,
+   "glass",
+   -94,
+   10103,
+   28362,
+   "median of other countries"
+  ],
+  [
+   "DK",
+   2020,
+   "glass",
+   -94,
+   10020,
+   28130,
+   "median of other countries"
+  ],
+  [
+   "FI",
+   2020,
+   "glass",
+   5460,
+   5460,
+   5460,
+   "two books"
+  ],
+  [
+   "LU",
+   2020,
+   "glass",
+   3552,
+   3552,
+   3552,
+   "written rate"
+  ],
+  [
+   "LT",
+   2020,
+   "glass",
+   -27,
+   2889,
+   8109,
+   "median of other countries"
+  ],
+  [
+   "LV",
+   2020,
+   "glass",
+   -25,
+   2711,
+   7611,
+   "median of other countries"
+  ],
+  [
+   "SI",
+   2020,
+   "glass",
+   -18,
+   1953,
+   5484,
+   "median of other countries"
+  ],
+  [
+   "HR",
+   2020,
+   "glass",
+   -18,
+   1891,
+   5307,
+   "median of other countries"
+  ],
+  [
+   "EE",
+   2020,
+   "glass",
+   -17,
+   1795,
+   5038,
+   "median of other countries"
+  ],
+  [
+   "HU",
+   2020,
+   "glass",
+   58,
+   58,
+   58,
+   "two books"
+  ],
+  [
+   "IT",
+   2020,
+   "glass",
+   -1160,
+   -1160,
+   -1160,
+   "two books"
+  ],
+  [
+   "DE",
+   2020,
+   "metals",
+   60100,
+   60100,
+   60100,
+   "two books"
+  ],
+  [
+   "FR",
+   2020,
+   "metals",
+   -17149,
+   21954,
+   118834,
+   "median of other countries"
+  ],
+  [
+   "ES",
+   2020,
+   "metals",
+   17822,
+   17822,
+   17822,
+   "two books"
+  ],
+  [
+   "IT",
+   2020,
+   "metals",
+   17410,
+   17410,
+   17410,
+   "two books"
+  ],
+  [
+   "NL",
+   2020,
+   "metals",
+   15680,
+   15680,
+   15680,
+   "two books"
+  ],
+  [
+   "BE",
+   2020,
+   "metals",
+   -6434,
+   8237,
+   44584,
+   "median of other countries"
+  ],
+  [
+   "HU",
+   2020,
+   "metals",
+   4594,
+   4594,
+   4594,
+   "two books"
+  ],
+  [
+   "SE",
+   2020,
+   "metals",
+   0,
+   3418,
+   18503,
+   "median of other countries"
+  ],
+  [
+   "RO",
+   2020,
+   "metals",
+   -2607,
+   3338,
+   18067,
+   "median of other countries"
+  ],
+  [
+   "AT",
+   2020,
+   "metals",
+   -2290,
+   2932,
+   15869,
+   "median of other countries"
+  ],
+  [
+   "FI",
+   2020,
+   "metals",
+   2879,
+   2879,
+   2879,
+   "two books"
+  ],
+  [
+   "DK",
+   2020,
+   "metals",
+   -1625,
+   2081,
+   11262,
+   "median of other countries"
+  ],
+  [
+   "LU",
+   2020,
+   "metals",
+   1499,
+   1499,
+   1499,
+   "written rate"
+  ],
+  [
+   "LT",
+   2020,
+   "metals",
+   -749,
+   959,
+   5190,
+   "median of other countries"
+  ],
+  [
+   "EE",
+   2020,
+   "metals",
+   -626,
+   802,
+   4340,
+   "median of other countries"
+  ],
+  [
+   "SI",
+   2020,
+   "metals",
+   -571,
+   731,
+   3957,
+   "median of other countries"
+  ],
+  [
+   "LV",
+   2020,
+   "metals",
+   -522,
+   669,
+   3619,
+   "median of other countries"
+  ],
+  [
+   "HR",
+   2020,
+   "metals",
+   -141,
+   181,
+   980,
+   "median of other countries"
+  ],
+  [
+   "DE",
+   2020,
+   "paper",
+   492800,
+   492800,
+   492800,
+   "two books"
+  ],
+  [
+   "FI",
+   2020,
+   "paper",
+   84240,
+   84240,
+   84240,
+   "two books"
+  ],
+  [
+   "FR",
+   2020,
+   "paper",
+   -123722,
+   64703,
+   1325761,
+   "median of other countries"
+  ],
+  [
+   "ES",
+   2020,
+   "paper",
+   31007,
+   31007,
+   31007,
+   "two books"
+  ],
+  [
+   "BE",
+   2020,
+   "paper",
+   -20098,
+   10511,
+   215368,
+   "median of other countries"
+  ],
+  [
+   "AT",
+   2020,
+   "paper",
+   -14806,
+   7743,
+   158657,
+   "median of other countries"
+  ],
+  [
+   "SE",
+   2020,
+   "paper",
+   0,
+   7405,
+   151727,
+   "median of other countries"
+  ],
+  [
+   "RO",
+   2020,
+   "paper",
+   -12965,
+   6780,
+   138924,
+   "median of other countries"
+  ],
+  [
+   "DK",
+   2020,
+   "paper",
+   -10846,
+   5672,
+   116222,
+   "median of other countries"
+  ],
+  [
+   "HU",
+   2020,
+   "paper",
+   5541,
+   5541,
+   5541,
+   "two books"
+  ],
+  [
+   "LT",
+   2020,
+   "paper",
+   -3114,
+   1628,
+   33365,
+   "median of other countries"
+  ],
+  [
+   "SI",
+   2020,
+   "paper",
+   -2603,
+   1361,
+   27896,
+   "median of other countries"
+  ],
+  [
+   "HR",
+   2020,
+   "paper",
+   -2580,
+   1349,
+   27647,
+   "median of other countries"
+  ],
+  [
+   "EE",
+   2020,
+   "paper",
+   -2218,
+   1160,
+   23771,
+   "median of other countries"
+  ],
+  [
+   "LV",
+   2020,
+   "paper",
+   -1711,
+   895,
+   18335,
+   "median of other countries"
+  ],
+  [
+   "LU",
+   2020,
+   "paper",
+   831,
+   831,
+   831,
+   "written rate"
+  ],
+  [
+   "IT",
+   2020,
+   "paper",
+   -2315,
+   -2315,
+   -2315,
+   "two books"
+  ],
+  [
+   "DE",
+   2020,
+   "plastic",
+   405300,
+   405300,
+   405300,
+   "two books"
+  ],
+  [
+   "ES",
+   2020,
+   "plastic",
+   171644,
+   171644,
+   171644,
+   "two books"
+  ],
+  [
+   "IT",
+   2020,
+   "plastic",
+   163759,
+   163759,
+   163759,
+   "two books"
+  ],
+  [
+   "FR",
+   2020,
+   "plastic",
+   -208,
+   125915,
+   376139,
+   "median of other countries"
+  ],
+  [
+   "NL",
+   2020,
+   "plastic",
+   95680,
+   95680,
+   95680,
+   "two books"
+  ],
+  [
+   "BE",
+   2020,
+   "plastic",
+   -66,
+   40172,
+   120003,
+   "median of other countries"
+  ],
+  [
+   "HU",
+   2020,
+   "plastic",
+   36524,
+   36524,
+   36524,
+   "two books"
+  ],
+  [
+   "RO",
+   2020,
+   "plastic",
+   -58,
+   35173,
+   105071,
+   "median of other countries"
+  ],
+  [
+   "FI",
+   2020,
+   "plastic",
+   29972,
+   29972,
+   29972,
+   "two books"
+  ],
+  [
+   "SE",
+   2020,
+   "plastic",
+   0,
+   20316,
+   60690,
+   "median of other countries"
+  ],
+  [
+   "AT",
+   2020,
+   "plastic",
+   18846,
+   18846,
+   18846,
+   "two books"
+  ],
+  [
+   "DK",
+   2020,
+   "plastic",
+   -21,
+   12770,
+   38147,
+   "median of other countries"
+  ],
+  [
+   "LT",
+   2020,
+   "plastic",
+   -19,
+   11761,
+   35134,
+   "median of other countries"
+  ],
+  [
+   "HR",
+   2020,
+   "plastic",
+   -9,
+   5468,
+   16333,
+   "median of other countries"
+  ],
+  [
+   "SI",
+   2020,
+   "plastic",
+   -9,
+   5408,
+   16155,
+   "median of other countries"
+  ],
+  [
+   "LV",
+   2020,
+   "plastic",
+   -7,
+   4084,
+   12200,
+   "median of other countries"
+  ],
+  [
+   "LU",
+   2020,
+   "plastic",
+   1708,
+   1708,
+   1708,
+   "written rate"
+  ],
+  [
+   "EE",
+   2020,
+   "plastic",
+   -9,
+   -9,
+   -9,
+   "two books, other year"
+  ]
+ ],
+ "holdout_plastic": {
+  "mean_error_points": 6.483445253330634,
+  "countries": 7
+ },
+ "constant_count_plastic": [
+  [
+   "AT",
+   91007.0,
+   75682.0,
+   91007.0,
+   94528.24
+  ],
+  [
+   "DE",
+   1407700.0,
+   1524800.0,
+   1763600.0,
+   1930100.0
+  ],
+  [
+   "ES",
+   868015.0,
+   704811.0,
+   868015.0,
+   876455.3239999999
+  ],
+  [
+   "FI",
+   56208.0,
+   41201.0,
+   56208.0,
+   71172.64199999999
+  ],
+  [
+   "HU",
+   113059.0,
+   115214.0,
+   113059.0,
+   151738.376
+  ],
+  [
+   "IT",
+   1043847.0,
+   967032.0,
+   1043847.0,
+   1130790.912
+  ],
+  [
+   "NL",
+   299000.0,
+   272320.0,
+   299000.0,
+   368000.0
+  ]
+ ],
+ "break_flags_plastic": {
+  "switched": [
+   "AT",
+   "BE",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI"
+  ],
+  "flagged": [
+   "AT",
+   "DE",
+   "DK",
+   "ES",
+   "IE",
+   "LT",
+   "NL",
+   "SE"
+  ]
+ },
+ "vanished_2020_pool_without_finland": {
+  "plastic": {
+   "filed_twice": 921725.494,
+   "low": 923026.7443234014,
+   "central": 1171347.1927862924,
+   "high": 1399897.696754041
+  },
+  "metals": {
+   "filed_twice": 118484.71999999997,
+   "low": 87267.6283724174,
+   "central": 169011.40049023717,
+   "high": 365189.6378082192
+  },
+  "glass": {
+   "filed_twice": 289634.677,
+   "low": 291318.0959300931,
+   "central": 517775.4345915777,
+   "high": 890433.576054434
+  },
+  "paper": {
+   "filed_twice": 611273.2939999996,
+   "low": 417441.2224722644,
+   "central": 689037.2464157107,
+   "high": 1650222.3510021104
+  }
+ }
+}
