@@ -4,12 +4,12 @@ Each folder can contain an independent investigation. Only the Vite output in `d
 
 | Topic | What to reproduce |
 | --- | --- |
+| [Counting point](counting-point/) | When each EU country moved the recycling count, and the tonnes that left it |
 | [Materials](materials/) | National statistics, losses and the cost of making a usable output |
 | [Vision](vision/) | The product vocabulary and the CLIP prompt embeddings |
 | [Waste](waste/) | Global generation, national estimates and the 3D globe |
 | [Landfills](landfills/) | Scene pairs, exposed ground, agreement between sensors and controls |
 | [Collection](collection/) | Instructions for selected places, kept separate from national outcomes |
-| [Counting point](counting-point/) | When each EU country moved the recycling count, and the tonnes that left it |
 | [Design](design/) | The illustrated, curved packaging mockup |
 
 ## Start a topic
