@@ -1,0 +1,28 @@
+geo,material,loss_pct,low_pct,high_pct,scope,report_year
+AT,plastic,20,20,20,"Rate used in 2020, Eurostat country notes p. 2",2020
+DE,glass,5.3,5.3,5.3,all,2022
+DE,paper,6.3,6.3,6.3,all,2022
+DE,aluminium,32.8,32.8,32.8,all,2022
+DE,plastic,19.6,19.6,19.6,all,2022
+DE,wood,3.0,3.0,3.0,all,2022
+ES,plastic,20,20,20,all,2023
+ES,paper,1.54,1.54,1.79,sorting plant to residual waste plant,2023
+ES,aluminium,4.09,4.09,9.24,sorting plant to residual waste plant,2023
+ES,steel,6.7,6.7,16.17,sorting plant to residual waste plant,2023
+ES,wood,6,6,6,all,2023
+LU,plastic,16.65,16.65,16.65,all,2024
+LU,glass,9,9,9,all,2024
+LU,paper,2,2,2,all,2024
+LU,metals,27,27,27,all,2024
+NL,glass,14,11,17,all,2023
+NL,plastic,26,22,30,all,2023
+NL,metals,8,6,10,all,2023
+NO,plastic,23.35,18,28.7,"midpoint of commercial 18 and household 28.7",2023
+NO,paper,8,3,13,"midpoint of cardboard 3 and brown paper 13",2023
+NO,glass,0,0,0,all,2023
+NO,aluminium,37,37,37,not from ash,2023
+SI,plastic,6.7,6.7,6.7,exports only,2024
+SI,paper,0.1,0.1,0.1,exports only,2024
+SI,metals,0,0,0,exports only,2024
+CY,plastic,3.03,3.03,3.03,exports only,2022
+CY,steel,3.04,3.04,3.04,exports only,2022
