@@ -64,8 +64,9 @@ function HomesMath({ material }: { material: MaterialKey }) {
         comes from how many homes can recycle the item, how many take part and
         how much they put in. Some of those figures are assumptions. The study
         stops at the sale.
-        {material === 'film' &&
-          ' It does not track bags returned to stores.'}{' '}
+        {material === 'pet' &&
+          ' The section above uses industry figures to follow bottles further.'}
+        {material === 'film' && ' It does not track bags returned to stores.'}{' '}
         The Recycling Partnership, a nonprofit backed by more than 80 companies,
         published it in January 2024.
       </p>

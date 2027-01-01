@@ -5,10 +5,11 @@ import {
   type MouseEvent,
   type ReactNode,
 } from 'react'
-import { ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react'
+import { ArrowDown, ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react'
 import europe from '../data/europe.json'
 import { Arrows, ArrowShapes, usePixels } from './Arrows'
 import { items } from './catalog'
+import { PetLoop, showsPetLoop } from './PetLoop'
 import { country, places, type Place } from './rules'
 import { statusText } from './Stats'
 import { SymbolMath, SymbolTable } from './SymbolMath'
@@ -198,6 +199,8 @@ export function SymbolPage({
     setMaterial(key)
     const url = new URL(location.href)
     url.searchParams.set('material', key)
+    // A jump to the PET section must not stick to another material's address.
+    url.hash = ''
     if (!us) url.searchParams.set('place', place.key)
     history.replaceState(null, '', url)
   }
@@ -256,6 +259,11 @@ export function SymbolPage({
           <Practice key={place.region + run} shares={shares} />
         </section>
       </div>
+      {showsPetLoop(us, material, code) && (
+        <a className="pet-jump" href="#pet-loop">
+          See what happens to PET after that <ArrowDown size={16} />
+        </a>
+      )}
       <div className="split symbol-market">
         <div role="group" aria-label="Market">
           <button aria-pressed={us} onClick={() => setPlace(places[0])}>
@@ -331,6 +339,7 @@ export function SymbolPage({
           </>
         )}
       </div>
+      <PetLoop material={material} code={code} place={place} />
       {us && item && (
         <a className="link" href={'/check/' + item}>
           Check {article(items[item].name)} <ArrowRight size={16} />

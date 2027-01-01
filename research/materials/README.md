@@ -35,7 +35,7 @@ python3 research/materials/households.py
 
 It downloads the report to `.cache/households`, checks its SHA-256 and writes [the snapshot](../../public/data/households.json) in US short tons. `generated` and `sold` are printed in Figure 14. `lost` is the length of a bar in Figure 13, rounded to 100 tons, because the report prints no number there. `sorts` is the share the study assumes a sorting plant sells on. A changed report stops the script.
 
-Collected is (sold + lost) / generated. For groups without a deposit it matches sold / sorts to a tenth of a point. Glass, aluminum cans and PET bottles also come back through deposit systems, where the study counts no loss. No row has a weight for the finished material.
+Collected is (sold + lost) / generated. For groups without a deposit it matches sold / sorts to a tenth of a point. Glass, aluminum cans and PET bottles also come back through deposit systems, where the study counts no loss. No row has a weight for the finished material. For PET, [two other reports](../pet/README.md) also weigh the clean plastic that recyclers make.
 
 After changing a number or the drawing, rebuild and start the preview as above. Then replace the link preview.
 

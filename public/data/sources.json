@@ -926,5 +926,33 @@
   "denimTrim": [
     "Ellen MacArthur Foundation · The Jeans Redesign, metal rivets, p. 10",
     "https://content.ellenmacarthurfoundation.org/m/165bfe9c7cf5fc27/original/The-Jeans-Redesign-Guidelines.pdf#page=10"
+  ],
+  "petSold": [
+    "NAPCOR · US bottles sold for recycling, 2018, p. 9",
+    "https://plasticsrecycling.org/wp-content/uploads/2024/08/2018-Post-consumer-PET-Recycling-Activity.pdf#page=9"
+  ],
+  "petFlake": [
+    "NAPCOR, PET trade group · US bottle flake, 2018, p. 11",
+    "https://plasticsrecycling.org/wp-content/uploads/2024/08/2018-Post-consumer-PET-Recycling-Activity.pdf#page=11"
+  ],
+  "petUses": [
+    "NAPCOR · Recycled PET end uses, US and Canada, 2018, p. 13",
+    "https://plasticsrecycling.org/wp-content/uploads/2024/08/2018-Post-consumer-PET-Recycling-Activity.pdf#page=13"
+  ],
+  "petHistory": [
+    "NAPCOR · US bottle flake, 1995 to 2018, p. 21",
+    "https://plasticsrecycling.org/wp-content/uploads/2024/08/2018-Post-consumer-PET-Recycling-Activity.pdf#page=21"
+  ],
+  "petFlow": [
+    "ICIS with PET and drinks trade groups · Europe PET flow, 2022, Fig. 1",
+    "https://cjp-rbi-icis.s3.eu-west-1.amazonaws.com/wp-content/uploads/sites/7/2024/04/02155751/PET-Market-in-Europe-State-of-Play_2022-data.pdf#page=6"
+  ],
+  "petYield": [
+    "ICIS with PET and drinks trade groups · Europe recycler input and output, Fig. 18",
+    "https://cjp-rbi-icis.s3.eu-west-1.amazonaws.com/wp-content/uploads/sites/7/2024/04/02155751/PET-Market-in-Europe-State-of-Play_2022-data.pdf#page=14"
+  ],
+  "petEnds": [
+    "ICIS with PET and drinks trade groups · Europe recycled PET end uses, Fig. 20",
+    "https://cjp-rbi-icis.s3.eu-west-1.amazonaws.com/wp-content/uploads/sites/7/2024/04/02155751/PET-Market-in-Europe-State-of-Play_2022-data.pdf#page=16"
   ]
 }

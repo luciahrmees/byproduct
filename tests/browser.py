@@ -742,6 +742,14 @@ def check_symbol():
     # The report's own words for the first loss are "lost to trash in homes".
     expect(steps.nth(0)).to_contain_text("68 lb in the trash")
     expect(steps.nth(1)).to_contain_text("72 lb never sold")
+    loop = page.locator(".pet-loop")
+    expect(loop.locator("h2")).to_have_text(
+        "In 2018, 20 of every 100 lb of PET bottles became clean plastic."
+    )
+    page.get_by_role("link", name="See what happens to PET after that").click()
+    expect(loop.locator("h2")).to_be_in_viewport(ratio=1)
+    summary = page.locator(".pet-math summary")
+    assert summary.bounding_box()["height"] >= 44
 
     # A number only appears once its arrow has drained to it. The clock of every
     # animation is moved by hand, so a slow machine sees the same frames.
@@ -786,6 +794,8 @@ def check_symbol():
     )
     expect(page.locator(".subject")).to_contain_text("100 lb of bags and wrappers")
     expect(steps.nth(1)).to_contain_text("99.9 lb never sold")
+    expect(loop).to_have_count(0)
+    expect(page.locator(".pet-jump")).to_have_count(0)
     note = page.locator(".stage .widened")
     expect(note).to_contain_text("too thick")
     settle()
@@ -807,6 +817,14 @@ def check_symbol():
     expect(page.locator("header .location")).to_contain_text("European Union")
     expect(page.locator(".subject")).to_contain_text("100 kg of glass packaging")
     expect(steps.nth(0)).to_contain_text("Not counted")
+    expect(loop).to_have_count(0)
+    page.locator(".groups .tile", has_text="Plastic").click()
+    expect(loop.locator("h2")).to_contain_text(
+        "made 38 kg of clean plastic for every 100 kg of PET packaging sold"
+    )
+    expect(loop).to_contain_text("the EU, the UK, Norway and Switzerland")
+    page.locator(".groups .tile", has_text="Glass").click()
+    expect(loop).to_have_count(0)
 
     # A blank and an impossible total both refuse to look like a result.
     page.locator(".nations .tile", has_text="Romania").click()
@@ -815,6 +833,9 @@ def check_symbol():
     assert "place=RO" in urlsplit(page.url).query
     assert "material=glass" in urlsplit(page.url).query
     # Croatia's 4.8% is thinner than its tile can show. The larger EU tile could show it.
+    link("/materials/symbol?place=RO&material=pet")
+    page.locator(".pet-math summary").click()
+    expect(loop).to_contain_text("Why is the symbol above blank?")
     link("/materials/symbol?place=HR&material=steel")
     expect(page.locator(".nations .widened")).to_contain_text("under 10%")
     link("/materials/symbol?place=CY&material=steel")
@@ -836,6 +857,12 @@ def check_symbol():
     link("/materials/symbol")
     page.locator(".tile", has_text="Bags and wrappers").click()
     expect(page.locator(".practice .arrows")).to_be_in_viewport(ratio=1)
+    for path in ["/materials/symbol", "/materials/symbol?place=DE&material=pet"]:
+        link(path)
+        expect(page.locator(".pet-loop")).to_be_visible()
+        page.locator(".pet-math summary").click()
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), path
+    market("United States")
     page.set_viewport_size({"width": 1440, "height": 1000})
     print(
         "Symbol to scale, drain order, missing steps and both markets passed.",

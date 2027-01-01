@@ -1,0 +1,188 @@
+.pet-jump {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.pet-loop {
+  margin: 30px 0 8px;
+  padding: 28px 0 14px;
+  border-block: 1px solid var(--line);
+  scroll-margin-top: 14px;
+}
+.symbol-page .pet-loop h2 {
+  display: block;
+  height: auto;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.pet-scope {
+  max-width: 760px;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.pet-scope b {
+  display: block;
+}
+.pet-bars {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+.pet-bars li {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) 80px;
+  grid-template-areas: 'label track value';
+  align-items: center;
+  column-gap: 14px;
+  padding: 5px 0;
+}
+.pet-bars span {
+  grid-area: label;
+  font-size: 15px;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+}
+.pet-bars b {
+  grid-area: value;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pet-bars li > i {
+  grid-area: track;
+  height: 24px;
+  background: var(--red);
+}
+.pet-bars li > i > i {
+  display: block;
+  height: 100%;
+  background: var(--blue);
+}
+/* A slice of the clean plastic. The rest of it was used elsewhere, not lost. */
+.pet-bars .slice {
+  margin-top: 8px;
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+}
+.pet-bars .slice > i {
+  background: #eef0f4;
+}
+.pet-key {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--danger);
+}
+.pet-uses {
+  margin: 28px 0 0;
+}
+.pet-uses h3 {
+  font-size: 19px;
+  font-weight: 690;
+  letter-spacing: -0.04em;
+}
+.pet-uses figcaption p {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.pet-strip {
+  display: flex;
+  gap: 2px;
+  height: 30px;
+  margin-top: 12px;
+}
+.pet-strip i {
+  flex-basis: 0;
+}
+.pet-uses ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 14px;
+}
+.pet-uses li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.pet-uses li::before {
+  content: '';
+  width: 13px;
+  height: 13px;
+  margin-right: 2px;
+}
+.pet-strip i:nth-child(1),
+.pet-uses li:nth-child(1)::before {
+  background: #0b2a8a;
+}
+.pet-strip i:nth-child(2),
+.pet-uses li:nth-child(2)::before {
+  background: #184ff2;
+}
+.pet-strip i:nth-child(3),
+.pet-uses li:nth-child(3)::before {
+  background: #6d91f7;
+}
+.pet-strip i:nth-child(4),
+.pet-uses li:nth-child(4)::before {
+  background: #a9befa;
+}
+.pet-strip i:nth-child(5),
+.pet-uses li:nth-child(5)::before {
+  background: #d5dffd;
+}
+/* The palest slice needs an edge to show on white. */
+.pet-strip i:nth-child(5),
+.pet-uses li:nth-child(5)::before {
+  box-shadow: inset 0 0 0 1px #4d64ad;
+}
+.pet-math {
+  margin-top: 10px;
+  font-size: 15px;
+}
+.pet-math summary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 6px;
+  color: #505d74;
+}
+.pet-math p {
+  max-width: 760px;
+  margin-top: 12px;
+}
+
+@media (max-width: 720px) {
+  .pet-loop {
+    margin-top: 24px;
+    padding-top: 22px;
+  }
+  .pet-bars li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'label value'
+      'track track';
+    row-gap: 4px;
+  }
+  .pet-bars b {
+    font-size: 20px;
+  }
+  .pet-bars li > i {
+    height: 18px;
+  }
+}
